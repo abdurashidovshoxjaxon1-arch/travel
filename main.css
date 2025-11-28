@@ -1,0 +1,244 @@
+@font-face {
+  font-display: swap;
+  font-family: "Kavoon";
+  font-style: normal;
+  font-weight: 400;
+  src: url("./font/kavoon-v25-latin-regular.woff2") format("woff2"),
+    url("./font/Kavoon-Regular.woff") format("woff");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Kavoon";
+  font-weight: 400;
+}
+* {
+  box-sizing: border-box;
+}
+.container {
+  width: 1240px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+.boshi-2 {
+  background: url("./images/unsplash_M2DarqcJIhM\ \(2\).svg") no-repeat center /
+    cover;
+}
+.boshi {
+  background: url(./images/men-girls-are-surfing_1321-1094\ 1.png) no-repeat
+    center / cover;
+  padding: 36px;
+}
+main {
+  gap: 16px;
+}
+.box {
+  display: flex;
+  justify-content: space-between;
+}
+.yonalish {
+  display: flex;
+  gap: 30px;
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.btn-2 {
+  padding: 2px 30px;
+  border-radius: 26px;
+  background-color: #ff8f50;
+}
+.nom {
+  color: white;
+  text-align: center;
+  padding: 100px;
+}
+.name {
+  color: #ff8f50;
+}
+.mini-box {
+  width: 300px;
+  height: 250px;
+  border: solid 1px black;
+  border-radius: 15px;
+}
+.big-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  width: 932px;
+  gap: 16px;
+}
+.sp {
+  padding: 20px;
+  margin: 20px;
+}
+h4 {
+  color: #ff8f50;
+}
+.beach {
+  width: 355px;
+  border-radius: 20px;
+  border: 1px solid black;
+  position: relative;
+}
+.name-2 {
+  padding: 5px;
+}
+.small {
+  color: #ff8f50;
+}
+.father {
+  display: flex;
+  flex-wrap: wrap;
+  width: 1095px;
+  gap: 10px;
+}
+.btn {
+  background-color: #ff8f50;
+  padding: 3px 40px;
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  left: 235px;
+  border-radius: 26px;
+}
+.btn-2 {
+  background-color: #ff8f50;
+  padding: 10px 60px;
+  border-radius: 26px;
+  margin: 10px;
+}
+.sp-2 {
+  color: #ff8f50;
+}
+.aylana {
+  width: 300px;
+}
+p {
+  color: rgb(68, 66, 66);
+}
+.aylanani-otasi {
+  display: flex;
+  gap: 30px;
+  width: 1000px;
+}
+.nomi-rasmni {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+.nomi-rasmni::before {
+  content: "";
+  background: url("./images/Icone\ \(4\).svg") no-repeat center / cover;
+  width: 30px;
+  height: 30px;
+}
+.img-btn {
+  padding: 5px 40px;
+  border-radius: 15px;
+  margin: 60px;
+}
+section {
+  margin-top: 30px;
+}
+.visa {
+  margin-top: 100px;
+  width: 300px;
+  height: 260px;
+  border: 1px solid black;
+  border-radius: 15px;
+  position: relative;
+  margin-right: 30px;
+  padding: 15px;
+}
+hr {
+  color: #ff8f50;
+  width: 20;
+}
+h5 {
+  margin-top: 50px;
+}
+.visa-img {
+  margin-bottom: 20px;
+  width: 100px;
+  position: absolute;
+  z-index: 1;
+  bottom: 180px;
+  left: 95px;
+}
+.visa-father {
+  display: flex;
+  white-space: 1000px;
+  align-items: center;
+  justify-content: center;
+}
+.input-type {
+  margin: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  padding: 10px;
+}
+.input-box {
+  background: url(./images/Rectangle\ 37.png) no-repeat center / cover;
+  padding: 10px;
+  width: 940px;
+}
+.btn-5 {
+  padding: 10px;
+  color: black;
+  background-color: #ff8f50;
+  border-radius: 15px;
+}
+ul {
+  text-decoration-line: none;
+}
+.ul-section {
+  display: flex;
+  justify-content: space-around;
+  background-color: black;
+  width: 950px;
+}
+.ul-box {
+  display: flex;
+  padding: 10px;
+}
+.menu {
+  color: white;
+  padding: 10px;
+  padding-right: 5px;
+}
+.menu::before {
+  content: "";
+  background: url("./") no-repeat center / cover;
+  width: 30px;
+  height: 30px;
+}
+.box-nomi {
+  color: white;
+  width: 200px;
+  margin-top: 30px;
+}
+.nomi-h4 {
+  color: white;
+  margin-top: 70px;
+  margin-bottom: 30px;
+}
+/* .beach {
+  display: flex;
+  width: 960px;
+} */
+.img {
+  height: 358px;
+}
